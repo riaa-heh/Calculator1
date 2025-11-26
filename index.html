@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="assignment.css">
+    <title>Calculator</title>
+</head>
+
+<body>
+    <section class="container my-4 row mx-auto">
+
+        <div class="calculator col-sm-5 mx-auto row ">
+            <div  id="d1" class="previous_value bg-dark p-2 rounded my-1 col-12 text-warning" style="height: 35px;"></div>
+            <div id="d2" class="current_value bg-dark p-2 rounded my-1 col-12 text-warning text-end" style="height: 35px;"></div>
+
+
+            <button class="btn red col-3">C</button>
+            <button id="d3" class="btn gray col-6" onclick="clearx()">DEL</button>
+            <button class="btn divide col-3"  onclick="operations('/')">/</button>
+
+            <button class="btn col-3" onclick="operations(7)">7</button>
+            <button class="btn col-3"  onclick="operations(8)">8</button>
+            <button class="btn col-3" onclick="operations(9)">9</button>
+            <button class="btn multiply col-3"  onclick="operations('*')" >x</button>
+
+            <button class="btn col-3"  onclick="operations(4)">4</button>
+            <button class="btn col-3"  onclick="operations(5)">5</button>
+            <button class="btn col-3"  onclick="operations(6)">6</button>
+            <button class="btn col-3 subtract"  onclick="operations('-')">-</button>
+
+            <button class="btn col-3 col-3"  onclick="operations(1)">1</button>
+            <button class="btn col-3"  onclick="operations(2)">2</button>
+            <button class="btn col-3"  onclick="operations(3)">3</button>
+            <button class="btn col-3 add"  onclick="operations('+')">+</button>
+
+            <button class="btn col-4 wide"  onclick="operations(0)">0</button>
+            <button class="btn col-8 equal" onclick="calculate()">=</button>
+
+        </div>
+        </div>
+</body>
+<script>
+    function operations(x){
+        document.querySelector('#d2').innerHTML += x
+    }
+    
+
+    function calculate(){
+        y = document.querySelector('#d2').innerHTML
+     document.querySelector('#d1').innerHTML = ` ${y} = ${eval(y)}`
+     document.querySelector('#d2').innerHTML = `${eval(y)}`
+    }
+
+    function clearx(){
+       document.querySelector('#d1').innerHTML = ""
+       
+       document.querySelector('#d2').innerHTML = ""
+    }
+
+
+</script>
+
+</html>
