@@ -1,0 +1,62 @@
+*{
+    box-sizing: border-box;
+    /* font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; */
+}
+
+.calculator{
+    margin: 30px auto;
+    padding: 5px;
+    width: 350px;
+    background: white;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgb(157, 151, 151);
+}
+
+.display{
+  /* flex-direction: column; */
+  background: black;
+  color: green;
+  font-size: 21px;
+  font-weight: 200px;
+  margin: 20px;
+  border-radius: 6px;
+
+}
+
+.btn{
+    background: rgb(206, 178, 178);
+    color: black;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    padding: 12px;
+    margin: 2px auto;
+}
+
+.btn:hover{
+    color: purple;
+}
+.red{
+    background: red;
+    width: 20%;
+    color: white;
+}
+.divide{
+    background: blue;
+    color: #fff;
+}
+
+
+
+
+
+.equal{
+    color: white;
+    background: green;
+    padding: 12px;
+}
+
+.wide{
+ width: 30%;
+}
